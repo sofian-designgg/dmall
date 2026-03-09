@@ -25,3 +25,4 @@ python main.py
 
 ## Commande
 `+dmall [message]` -> Tape `CONFIRMER` pour valider
+"# dmall" 
